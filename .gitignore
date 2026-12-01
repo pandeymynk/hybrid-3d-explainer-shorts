@@ -1,0 +1,15 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+*.zip
+*.mp4
+*.wav
+*.mp3
+*.png
+!docs/*.png
+out/
+voice_out/
+*_render/
+*_previews/
+.venv*/
+tmp/
